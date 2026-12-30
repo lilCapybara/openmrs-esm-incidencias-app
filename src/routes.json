@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.openmrs.org/routes.schema.json",
+  "backendDependencies": {
+    "webservices.rest": ">=2.2.0"
+  },
+  "extensions": [
+    {
+      "name": "incidencias-dashboard-link",
+      "slot": "homepage-dashboard-slot",
+      "component": "incidenciasDashboardLink",
+      "privileges": [
+        "Get Encounters"
+      ],
+      "meta": {
+        "name": "incidencias",
+        "slot": "incidencias-dashboard-slot",
+        "title": "Incidencias"
+      },
+      "order": 12
+    },
+    {
+      "name": "incidencias-dashboard",
+      "slot": "incidencias-dashboard-slot",
+      "component": "incidenciasDashboard"
+    }
+  ]
+}

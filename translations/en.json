@@ -1,0 +1,17 @@
+{
+  "cantidad": "Count",
+  "desde": "From",
+  "errorCargando": "Incidents could not be loaded",
+  "hasta": "To",
+  "incidencias": "Incidents",
+  "incidenciasDescription": "Number and percentage of incidents by the place where they occurred.",
+  "incidenciasHeading": "Incident statistics",
+  "limpiarFechas": "Clear dates",
+  "lugar": "Place",
+  "periodoInvalido": "The \"To\" date cannot be earlier than \"From\".",
+  "porcentaje": "Percentage",
+  "sinIncidencias": "There are no incidents recorded yet.",
+  "sinIncidenciasPeriodo": "There were no incidents in the selected period.",
+  "sinLugar": "No place recorded",
+  "totalIncidencias": "Total incidents"
+}

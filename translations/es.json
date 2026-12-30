@@ -1,0 +1,17 @@
+{
+  "cantidad": "Cantidad",
+  "desde": "Desde",
+  "errorCargando": "No se pudieron cargar las incidencias",
+  "hasta": "Hasta",
+  "incidencias": "Incidencias",
+  "incidenciasDescription": "Cantidad y porcentaje de incidencias según el lugar donde ocurrieron.",
+  "incidenciasHeading": "Estadísticas de incidencias",
+  "limpiarFechas": "Limpiar fechas",
+  "lugar": "Lugar",
+  "periodoInvalido": "La fecha \"Hasta\" no puede ser anterior a \"Desde\".",
+  "porcentaje": "Porcentaje",
+  "sinIncidencias": "Todavía no hay incidencias registradas.",
+  "sinIncidenciasPeriodo": "No hubo incidencias en el período elegido.",
+  "sinLugar": "Sin lugar registrado",
+  "totalIncidencias": "Total de incidencias"
+}
